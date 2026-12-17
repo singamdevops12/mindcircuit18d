@@ -4,145 +4,266 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SINGAM GAMING</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Singam Aravind World</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
-  background: #080808;
-  color: white;
-  font-family: 'Outfit', sans-serif;
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --gold: #d4af37;
+    --lightgold: #f7df91;
+    --black: #080808;
 }
 
 header {
-  background: #111;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 2px solid #ff8c00;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(0,0,0,.96);
+    border-bottom: 1px solid var(--gold);
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
-  color: #ff8c00;
-  font: 900 27px Orbitron;
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    margin-left: 22px;
+    font-size: 14px;
 }
 
 nav a:hover {
-  color: orange;
+    color: var(--gold);
 }
 
 .hero {
-  min-height: 420px;
-  padding: 90px 20px;
-  text-align: center;
-  background: radial-gradient(circle, #482300, #080808 70%);
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    background:
+    radial-gradient(ellipse at center,
+    #382b0b 0%, #17120a 35%, #080808 75%);
 }
 
 .hero h1 {
-  font: 900 clamp(40px, 9vw, 85px) Orbitron;
-  color: #ff9500;
-  text-shadow: 0 0 30px #ff6500;
+    color: var(--gold);
+    font-size: clamp(35px, 7vw, 75px);
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
 }
 
 .hero p {
-  margin: 25px auto;
-  color: #ccc;
-  font-size: 18px;
+    color: #ccc;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    background: linear-gradient(45deg, #a67c18, #ffe7a0);
+    color: black;
+    padding: 14px 32px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 20px var(--gold);
+}
+
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--gold);
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    color: #ccc;
+    font-size: 17px;
+}
+
+.gold-line {
+    width: 90px;
+    height: 3px;
+    background: var(--gold);
+    margin: 20px auto 35px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border: 2px solid #9c7b28;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #b58b2a;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.social-links a {
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: black;
+}
+
+form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+input, textarea {
+    padding: 16px;
+    border: 1px solid #9c7b28;
+    border-radius: 8px;
+    background: #171717;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical;
 }
 
 button {
-  background: #ff9000;
-  color: black;
-  border: none;
-  padding: 13px 30px;
-  border-radius: 6px;
-  font-weight: 900;
-  cursor: pointer;
-  transition: .3s;
+    background: var(--gold);
+    color: black;
+    border: none;
+    padding: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
 }
 
 button:hover {
-  background: white;
-  transform: scale(1.05);
+    background: var(--lightgold);
 }
 
-.games {
-  padding: 55px 8%;
-  text-align: center;
-}
-
-.games h2 {
-  font: 700 30px Orbitron;
-  color: orange;
-  margin-bottom: 35px;
-}
-
-.game-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 25px;
-}
-
-.game-card {
-  background: #171717;
-  border: 1px solid #603600;
-  border-radius: 12px;
-  overflow: hidden;
-  transition: .3s;
-}
-
-.game-card:hover {
-  transform: translateY(-8px);
-  border-color: orange;
-  box-shadow: 0 0 20px #ff880044;
-}
-
-.game-card img {
-  width: 100%;
-  height: 170px;
-  object-fit: cover;
-}
-
-.game-card h3 {
-  padding: 15px 10px;
-  color: orange;
-}
-
-.game-card button {
-  margin: 5px 0 20px;
+#formStatus {
+    color: var(--lightgold);
 }
 
 footer {
-  padding: 25px;
-  text-align: center;
-  background: #111;
-  color: #888;
-  border-top: 1px solid #ff9000;
+    background: #111;
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #725a20;
+    color: var(--gold);
 }
 
-@media(max-width:600px) {
-  header {
-    flex-direction: column;
-    gap: 15px;
-  }
-  nav a {
-    margin: 0 7px;
-    font-size: 14px;
-  }
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0,0,0,.95);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+.lightbox span {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
 }
 </style>
 </head>
@@ -150,64 +271,193 @@ footer {
 <body>
 
 <header>
-  <div class="logo">SINGAM 🦁</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#games">Games</a>
-    <a href="#about">About</a>
-  </nav>
+    <div class="logo">SINGAM ARAVIND</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#social">Social</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<section class="hero" id="home">
-  <h1>SINGAM GAMING</h1>
-  <p>WELCOME TO THE ULTIMATE GAMING WORLD!</p>
-  <button onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">
-    EXPLORE GAMES
-  </button>
+<!-- HOME -->
+
+<div class="hero" id="home">
+    <h1>SINGAM ARAVIND</h1>
+    <h2>WELCOME TO MY WORLD</h2>
+
+    <p>MY DREAMS. MY PASSION. MY IDENTITY.</p>
+
+    <a href="#about" class="btn">EXPLORE MY WORLD</a>
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT ME</h2>
+    <div class="gold-line"></div>
+
+    <p>
+        Hello Everyone!
+
+        Welcome to Singam Aravind World.
+
+        This is my personal space where I share
+        my photographs, interests, achievements
+        and memorable moments.
+
+        Dream Big. Stay Strong. Keep Growing.
+    </p>
 </section>
 
-<section class="games" id="games">
-  <h2>🔥 POPULAR GAMES</h2>
+<!-- GALLERY -->
 
-  <div class="game-container">
+<section id="gallery">
+    <h2 class="section-title">MY PHOTO GALLERY</h2>
+    <div class="gold-line"></div>
 
-    <div class="game-card">
-      <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Gaming setup">
-      <h3>Battle Arena</h3>
-      <button onclick="playGame('Battle Arena')">PLAY NOW</button>
+    <div class="gallery">
+        <img src="images/photo1.jpg"
+             alt="Gallery photo 1"
+             onclick="openImage(this.src)">
+
+        <img src="images/photo2.jpg"
+             alt="Gallery photo 2"
+             onclick="openImage(this.src)">
+
+        <img src="images/photo3.jpg"
+             alt="Gallery photo 3"
+             onclick="openImage(this.src)">
     </div>
-
-    <div class="game-card">
-      <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600" alt="Gaming">
-      <h3>Action World</h3>
-      <button onclick="playGame('Action World')">PLAY NOW</button>
-    </div>
-
-    <div class="game-card">
-      <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=600" alt="Video game">
-      <h3>Gaming Zone</h3>
-      <button onclick="playGame('Gaming Zone')">PLAY NOW</button>
-    </div>
-
-  </div>
 </section>
 
-<section class="games" id="about">
-  <h2>ABOUT SINGAM</h2>
-  <p>POWER • SKILL • VICTORY</p>
-  <p style="margin-top:15px;color:#aaa">
-    Welcome to the world of SINGAM GAMING!
-  </p>
+<!-- IMAGE PREVIEW -->
+
+<div class="lightbox" id="lightbox"
+     onclick="closeImage()">
+
+    <span>&times;</span>
+
+    <img id="preview" alt="Photo preview">
+</div>
+
+<!-- SOCIAL MEDIA -->
+
+<section id="social">
+    <h2 class="section-title">CONNECT WITH ME</h2>
+    <div class="gold-line"></div>
+
+    <div class="social-links">
+
+        <a href="https://instagram.com/"
+           target="_blank" rel="noopener noreferrer">
+           Instagram
+        </a>
+
+        <a href="https://facebook.com/"
+           target="_blank" rel="noopener noreferrer">
+           Facebook
+        </a>
+
+        <a href="https://youtube.com/"
+           target="_blank" rel="noopener noreferrer">
+           YouTube
+        </a>
+
+        <a href="https://linkedin.com/"
+           target="_blank" rel="noopener noreferrer">
+           LinkedIn
+        </a>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+    <h2 class="section-title">CONTACT ME</h2>
+    <div class="gold-line"></div>
+
+    <form id="contactForm">
+
+        <input type="text"
+               name="name"
+               placeholder="Your Name"
+               maxlength="80"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Your Email"
+               maxlength="150"
+               required>
+
+        <textarea name="message"
+                  placeholder="Write Your Message..."
+                  maxlength="3000"
+                  required></textarea>
+
+        <button type="submit">
+            SEND MESSAGE
+        </button>
+
+        <p id="formStatus" aria-live="polite"></p>
+
+    </form>
 </section>
 
 <footer>
-  © 2026 SINGAM GAMING | ALL RIGHTS RESERVED
+    <h3>SINGAM ARAVIND WORLD</h3>
+
+    <p>© 2026 All Rights Reserved.</p>
+
+    <p>Designed with Passion & Gold.</p>
 </footer>
 
 <script>
-function playGame(game) {
-  alert("🔥 Welcome to " + game + "!");
+function openImage(src) {
+    document.getElementById("preview").src = src;
+    document.getElementById("lightbox").style.display = "flex";
 }
+
+function closeImage() {
+    document.getElementById("lightbox").style.display = "none";
+}
+
+document.getElementById("contactForm")
+.addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    const status = document.getElementById("formStatus");
+    const button = this.querySelector("button");
+
+    status.textContent = "Sending message...";
+    button.disabled = true;
+
+    try {
+        const response = await fetch("/contact", {
+            method: "POST",
+            body: new URLSearchParams(new FormData(this))
+        });
+
+        const result = await response.text();
+
+        if (!response.ok) {
+            throw new Error(result);
+        }
+
+        status.textContent = result;
+        this.reset();
+
+    } catch (error) {
+        status.textContent = "Message could not be sent. Please try again.";
+    } finally {
+        button.disabled = false;
+    }
+});
 </script>
 
 </body>
